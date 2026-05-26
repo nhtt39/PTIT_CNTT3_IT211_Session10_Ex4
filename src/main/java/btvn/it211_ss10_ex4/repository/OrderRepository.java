@@ -1,0 +1,6 @@
+package btvn.it211_ss10_ex4.repository;
+
+import btvn.it211_ss10_ex4.entity.Order;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface OrderRepository extends JpaRepository<Order, Long> {}
